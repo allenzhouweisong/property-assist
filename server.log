@@ -1,0 +1,23 @@
+
+> property-assist@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.2.128:3000
+- Environments: .env.local
+
+✓ Starting...
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+✓ Ready in 654ms
+ GET / 200 in 878ms (compile: 724ms, proxy.ts: 62ms, render: 92ms)
+ GET / 200 in 433ms (compile: 368ms, proxy.ts: 17ms, render: 49ms)
+⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 825ms (compile: 5ms, proxy.ts: 797ms, render: 22ms)
+ POST /api/chat 200 in 12.8s (compile: 240ms, proxy.ts: 267ms, render: 12.3s)
+✓ Compiled in 633ms
+ GET / 200 in 448ms (compile: 55ms, proxy.ts: 353ms, render: 39ms)
+ GET / 200 in 323ms (compile: 8ms, proxy.ts: 222ms, render: 94ms)
+ POST /api/chat 200 in 4.3s (compile: 12ms, proxy.ts: 296ms, render: 4.0s)
+[?25h
